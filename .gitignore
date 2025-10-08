@@ -1,0 +1,74 @@
+# .gitignore for a .NET / Visual Studio project
+# Keeps build outputs, IDE files, secrets, and uploaded user files out of source control
+
+## Build artifacts
+/bin/
+/obj/
+**/bin/
+**/obj/
+
+## Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Rider
+.idea/
+*.DotSettings.user
+
+## VS Code
+.vscode/
+
+## Publish outputs
+/publish/
+*.Publish.xml
+*.pubxml
+*.PublishProfiles
+
+## NuGet
+*.nupkg
+packages/
+project.assets.json
+API.csproj.nuget.*
+
+## Logs, temp
+*.log
+*.tmp
+*.temp
+temp/
+tmp/
+
+## User secrets and local settings
+secrets.json
+appsettings.Development.json
+# If you keep other environment-specific local files, add them here (e.g. appsettings.Local.json)
+
+## Database files
+*.mdf
+*.ldf
+*.db
+*.db-journal
+
+## Uploaded files (user content)
+wwwroot/uploads/
+wwwroot/uploads/**
+
+## OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.DS_Store
+
+## Ignore compiled binaries and debug/release folders
+**/Debug/
+**/Release/
+
+## Optional: keep package lock files and config files tracked
+# Uncomment if you want to ignore npm/yarn artifacts
+# node_modules/
+# package-lock.json
+
+# End of file
+
