@@ -36,7 +36,7 @@ public class ChatHub(UserManager<AppUser> userManager, AppDbContext context) : H
                 ConectionId = connectionId,
                 UserName = userName,
                 FullName = currentUser!.FullName,
-                ProfileImage = currentUser!.ProfileImageUrl,
+                ProfileImageUrl = currentUser!.ProfileImageUrl,
             };
 
             OnlineUsers.TryAdd(userName!, user);
@@ -136,7 +136,7 @@ public class ChatHub(UserManager<AppUser> userManager, AppDbContext context) : H
             Id = u.Id,
             UserName = u.UserName,
             FullName = u.FullName,
-            ProfileImage = u.ProfileImageUrl,
+            ProfileImageUrl = u.ProfileImageUrl,
             IsOnline = onlineUsersSet.Contains(u.UserName!),
             UnReadCount = context.Messages.Count(m => m.SenderId == u.Id && m.ReceiverId == userName && !m.IsRead)
         }).OrderByDescending(u => u.IsOnline).ToListAsync();
