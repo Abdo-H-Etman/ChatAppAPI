@@ -96,7 +96,7 @@ public class ChatHub(UserManager<AppUser> userManager, AppDbContext context) : H
         var newMsg = new Message
         {
             Sender = await userManager.FindByNameAsync(senderId!),
-            Receiver = await userManager.FindByNameAsync(recipientId!),
+            Receiver = await userManager.FindByIdAsync(recipientId!),
             Content = message.Content,
             SentAt = DateTime.UtcNow,
             IsRead = false
