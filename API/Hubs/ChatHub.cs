@@ -51,9 +51,9 @@ public class ChatHub(UserManager<AppUser> userManager, AppDbContext context) : H
         await Clients.All.SendAsync("OnlineUsers", await GetAllUsers());
     }
 
-    public async Task LoadMessages(string recipientId, int pageNumber = 1)
+    public async Task LoadMessages(string recipientId)
     {
-        int pageSize = 10;
+        // int pageSize = 10;
         var userName = Context.User!.Identity!.Name;
         var currentUser = await userManager.FindByNameAsync(userName!);
 
@@ -63,8 +63,8 @@ public class ChatHub(UserManager<AppUser> userManager, AppDbContext context) : H
             .Where(m => (m.ReceiverId == currentUser.Id && m.SenderId == recipientId) ||
                         (m.ReceiverId == recipientId && m.SenderId == currentUser.Id))
             .OrderByDescending(m => m.SentAt)
-            .Skip((pageNumber - 1) * pageSize)
-            .Take(pageSize)
+            // .Skip((pageNumber - 1) * pageSize)
+            // .Take(pageSize)
             .OrderBy(m => m.SentAt)
             .Select(m => new MessageResponseDto
             {
