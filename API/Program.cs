@@ -1,6 +1,7 @@
 using System.Text;
 using API.Data;
 using API.Endpoints;
+using API.Extensions;
 using API.Hubs;
 using API.Models;
 using API.Services;
@@ -92,5 +93,8 @@ app.UseAuthorization();
 app.UseStaticFiles();
 app.MapHub<ChatHub>("/hubs/chat");
 app.MapAccountEndpoints();
+
+// Seed test data
+await app.SeedDataAsync();
 
 app.Run();
