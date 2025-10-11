@@ -12,7 +12,7 @@ public class SeedData
         var users = new List<AppUser>
         {
             new() {
-                Id = "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p",
+                Id = "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d",
                 UserName = "john_doe",
                 Email = "john@example.com",
                 FullName = "John Doe",
@@ -21,11 +21,11 @@ public class SeedData
             },
             new()
             {
-                Id = "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q",
+                Id = "2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e",
                 UserName = "jane_smith",
                 Email = "jane@example.com",
                 FullName = "Jane Smith",
-                ProfileImageUrl = "https://randomuser.me/api/portraits/men/55.jpg",
+                ProfileImageUrl = "https://randomuser.me/api/portraits/women/55.jpg",
                 EmailConfirmed = true
             },
             new()
@@ -39,7 +39,7 @@ public class SeedData
             },
             new()
             {
-                Id = "3c4d5e6f-7g8h-9i0j-1k2l-3m4n5o6p7q8r",
+                Id = "3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f",
                 UserName = "bob_wilson",
                 Email = "bob@example.com",
                 FullName = "Bob Wilson",
@@ -62,106 +62,66 @@ public class SeedData
         {
             new()
             {
-                SenderId = "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p", // John
-                ReceiverId = "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q", // Jane
+                SenderId = "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d", // John
+                ReceiverId = "2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e", // Jane
                 Content = "Hey Jane! How are you?",
                 SentAt = DateTime.UtcNow.AddHours(-48),
                 IsRead = true
             },
             new()
             {
-                SenderId = "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p", // John
-                ReceiverId = "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q", // Jane
-                Content = "Hey Jane! How are you?",
-                SentAt = DateTime.UtcNow.AddHours(-48),
+                SenderId = "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d", // John
+                ReceiverId = "2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e", // Jane
+                Content = "Are you free this weekend?",
+                SentAt = DateTime.UtcNow.AddHours(-47),
                 IsRead = true
             },
             new()
             {
-                SenderId = "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p", // John
-                ReceiverId = "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q", // Jane
-                Content = "Hey Jane! How are you?",
-                SentAt = DateTime.UtcNow.AddHours(-48),
-                IsRead = true
-            },
-            new()
-            {
-                SenderId = "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p", // John
-                ReceiverId = "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q", // Jane
-                Content = "Hey Jane! How are you?",
-                SentAt = DateTime.UtcNow.AddHours(-48),
-                IsRead = true
-            },
-            new()
-            {
-                SenderId = "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q", // Jane
-                ReceiverId = "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p", // John
+                SenderId = "2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e", // Jane
+                ReceiverId = "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d", // John
                 Content = "Hi John! I'm doing great, thanks for asking!",
                 SentAt = DateTime.UtcNow.AddHours(-47),
                 IsRead = true
             },
             new()
             {
-                SenderId = "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q", // Jane
-                ReceiverId = "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p", // John
-                Content = "Hi John! I'm doing great, thanks for asking!",
-                SentAt = DateTime.UtcNow.AddHours(-47),
+                SenderId = "2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e", // Jane
+                ReceiverId = "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d", // John
+                Content = "Yes, I should be available!",
+                SentAt = DateTime.UtcNow.AddHours(-46),
                 IsRead = true
             },
             new()
             {
-                SenderId = "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q", // Jane
-                ReceiverId = "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p", // John
-                Content = "Hi John! I'm doing great, thanks for asking!",
-                SentAt = DateTime.UtcNow.AddHours(-47),
-                IsRead = true
-            },
-            new()
-            {
-                SenderId = "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p", // John
-                ReceiverId = "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q", // Jane
-                Content = "Hey Jane! How are you?",
-                SentAt = DateTime.UtcNow.AddHours(-47),
-                IsRead = true
-            },
-            new()
-            {
-                SenderId = "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q", // Jane
-                ReceiverId = "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p", // John
-                Content = "Hi John! I'm doing great, thanks for asking!",
-                SentAt = DateTime.UtcNow.AddHours(-47),
-                IsRead = true
-            },
-            new()
-            {
-                SenderId = "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p", // John
-                ReceiverId = "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q", // Jane
-                Content = "Hey Jane! How are you?",
-                SentAt = DateTime.UtcNow.AddHours(-47),
-                IsRead = true
-            },
-            new()
-            {
-                SenderId = "3c4d5e6f-7g8h-9i0j-1k2l-3m4n5o6p7q8r", // Bob
-                ReceiverId = "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p", // John
+                SenderId = "3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f", // Bob
+                ReceiverId = "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d", // John
                 Content = "John, do you have time for a quick chat?",
                 SentAt = DateTime.UtcNow.AddHours(-24),
                 IsRead = true
             },
             new()
             {
-                SenderId = "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p", // John
-                ReceiverId = "3c4d5e6f-7g8h-9i0j-1k2l-3m4n5o6p7q8r", // Bob
+                SenderId = "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d", // John
+                ReceiverId = "3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f", // Bob
                 Content = "Sure Bob, what's up?",
                 SentAt = DateTime.UtcNow.AddHours(-23),
                 IsRead = false
             },
             new()
             {
-                SenderId = "2b3c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q", // Jane
-                ReceiverId = "3c4d5e6f-7g8h-9i0j-1k2l-3m4n5o6p7q8r", // Bob
+                SenderId = "2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e", // Jane
+                ReceiverId = "3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f", // Bob
                 Content = "Hello Bob! Are we still on for the meeting tomorrow?",
                 SentAt = DateTime.UtcNow.AddHours(-12),
+                IsRead = false
+            },
+            new()
+            {
+                SenderId = "3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f", // Bob
+                ReceiverId = "2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e", // Jane
+                Content = "Absolutely! See you at 2 PM.",
+                SentAt = DateTime.UtcNow.AddHours(-11),
                 IsRead = false
             }
         };
